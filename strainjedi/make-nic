@@ -1,0 +1,6 @@
+cp $jedi/control control
+if [ -f bmatrix ]; then
+   rm bmatrix
+fi
+which define >defout
+define <$jedi/define_in >>defout

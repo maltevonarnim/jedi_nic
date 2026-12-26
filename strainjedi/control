@@ -1,0 +1,11 @@
+$operating system unix
+$coord    file=coord
+$redund_inp
+new_version=1
+metric=3
+iprint=0
+$symmetry c1
+$redundant    file=coord
+$title
+test
+$end
